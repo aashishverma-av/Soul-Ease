@@ -1,0 +1,8 @@
+{
+  "name": "SoulEase - Your Emotional Sanctuary",
+  "description": "A compassionate platform offering professional emotional support via text, voice, and video calls, featuring an empathetic AI companion for immediate comfort.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
